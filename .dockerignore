@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+servicios/__pycache__/
+store/
+files/*.csv
+.git/
+*.pdf

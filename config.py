@@ -74,3 +74,11 @@ def asegurar_carpetas() -> None:
     """Crea las carpetas files/ y store/ si todavía no existen."""
     FILES_DIR.mkdir(parents=True, exist_ok=True)
     STORE_DIR.mkdir(parents=True, exist_ok=True)
+
+# ==============================================================================
+# 4. PARÁMETROS DE LA BATERÍA DE EXPERIMENTOS (21 COMBINACIONES)
+# ==============================================================================
+EXP_CAPACIDADES_CACHE = [2, 8, 32]
+EXP_CARGAS_TRABAJO = [1000, 10000, 100000]
+EXP_REPETICIONES = 5
+EXP_ESCALA_EXPONENCIAL = 8.0

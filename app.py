@@ -26,7 +26,7 @@ from kax_adapter import KaxManager
 from servicios.buffering_pipeline import ejecutar_servicio_buffering
 from servicios.jerarquia_memoria import ejecutar_servicio_jerarquia
 from servicios.memoria_compartida import ejecutar_servicio_memoria_compartida
-
+from servicios.experimento_cache import ejecutar_bateria_experimentos_cache
 
 def verificar_archivos_csv() -> bool:
     """Comprueba que los 4 archivos CSV estén dentro de la carpeta `files/`."""
@@ -51,6 +51,7 @@ def ejecutar_demostracion_completa(modo: str) -> None:
         r1 = ejecutar_servicio_jerarquia(kax_mgr)
         r2 = ejecutar_servicio_memoria_compartida(kax_mgr)
         r3 = ejecutar_servicio_buffering(kax_mgr)
+        r4 = ejecutar_bateria_experimentos_cache(kax_mgr)
 
         reporte_final = {
             "fecha_ejecucion": datetime.now().isoformat(timespec="seconds"),
@@ -58,6 +59,7 @@ def ejecutar_demostracion_completa(modo: str) -> None:
             "tema_5_2_jerarquia_memoria": r1,
             "tema_5_3_memoria_compartida": r2,
             "tema_5_4_buffering": r3,
+            "bateria_experimentos_cache": r4,
         }
 
         ruta_consolidado = STORE_DIR / "reporte_integral_jerarquia_memoria.json"
@@ -89,9 +91,10 @@ def menu_interactivo(modo_inicial: str) -> None:
         print("  [3] Tema 5.4 — Buffering Productor-Consumidor y Overflow")
         print("  [4] Ejecutar los 3 servicios completos + Reporte Final")
         print("  [5] Cambiar modo (auto / kax / local)")
+        print("  [6] Batería de experimentos: Sin Caché vs FIFO vs LRU (N=30, Exponencial)")
         print("  [0] Salir")
 
-        opcion = input("\nElige una opción (0-5): ").strip()
+        opcion = input("\nElige una opción (0-6): ").strip()
         if opcion == "0":
             print("¡Hasta luego!")
             break
@@ -102,7 +105,7 @@ def menu_interactivo(modo_inicial: str) -> None:
                 print(f"Modo cambiado a: {modo_actual.upper()}")
             else:
                 print("Opción no válida. Usa 'kax', 'local' o 'auto'.")
-        elif opcion in ("1", "2", "3", "4"):
+        elif opcion in ("1", "2", "3", "4", "6"):
             if not verificar_archivos_csv():
                 continue
             if opcion == "4":
@@ -116,6 +119,8 @@ def menu_interactivo(modo_inicial: str) -> None:
                         ejecutar_servicio_memoria_compartida(kax_mgr)
                     elif opcion == "3":
                         ejecutar_servicio_buffering(kax_mgr)
+                    elif opcion == "6":
+                        ejecutar_bateria_experimentos_cache(kax_mgr)
                 finally:
                     kax_mgr.limpiar_todo()
         else:

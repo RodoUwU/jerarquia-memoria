@@ -9,7 +9,7 @@
   "por_anio": [
     {
       "anio": "2023",
-      "pid_analizador": 7931,
+      "pid_analizador": 1785,
       "total_egresos": 3476,
       "hombres": 1339,
       "mujeres": 2136,
@@ -23,7 +23,7 @@
     },
     {
       "anio": "2024",
-      "pid_analizador": 7931,
+      "pid_analizador": 1785,
       "total_egresos": 4026,
       "hombres": 1584,
       "mujeres": 2442,
@@ -37,7 +37,7 @@
     },
     {
       "anio": "2025",
-      "pid_analizador": 7931,
+      "pid_analizador": 1785,
       "total_egresos": 4963,
       "hombres": 1946,
       "mujeres": 3016,

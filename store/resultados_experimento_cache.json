@@ -1,0 +1,1182 @@
+{
+  "configuracion": {
+    "combinaciones_totales": 21,
+    "capacidades_cache": [
+      2,
+      8,
+      32
+    ],
+    "cargas_trabajo": [
+      1000,
+      10000,
+      100000
+    ],
+    "repeticiones_por_combinacion": 5,
+    "distribucion": "exponencial",
+    "escala_exponencial": 8.0,
+    "llave_hash": "SHA-256",
+    "overhead_sha256_us": 0.6577,
+    "universo_claves_x60_x84": 73
+  },
+  "tabla_21_combinaciones": [
+    {
+      "algoritmo": "N/A",
+      "capacidad_slots": 0,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "miss": {
+        "promedio": 1000.0,
+        "mediana": 1000.0,
+        "desv_est": 0.0
+      },
+      "hit_rate_pct": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_lectura_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 16.1447,
+        "mediana": 15.8845,
+        "desv_est": 0.8856
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 16.4106,
+        "mediana": 16.1573,
+        "desv_est": 0.8946
+      },
+      "tiempo_total_ms": {
+        "promedio": 16.4106,
+        "mediana": 16.1573,
+        "desv_est": 0.8946
+      }
+    },
+    {
+      "algoritmo": "N/A",
+      "capacidad_slots": 0,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "miss": {
+        "promedio": 10000.0,
+        "mediana": 10000.0,
+        "desv_est": 0.0
+      },
+      "hit_rate_pct": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_lectura_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 16.6709,
+        "mediana": 14.9204,
+        "desv_est": 3.1034
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 16.9286,
+        "mediana": 15.1529,
+        "desv_est": 3.1515
+      },
+      "tiempo_total_ms": {
+        "promedio": 169.2864,
+        "mediana": 151.529,
+        "desv_est": 31.5146
+      }
+    },
+    {
+      "algoritmo": "N/A",
+      "capacidad_slots": 0,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "miss": {
+        "promedio": 100000.0,
+        "mediana": 100000.0,
+        "desv_est": 0.0
+      },
+      "hit_rate_pct": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_lectura_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 0.0,
+        "mediana": 0.0,
+        "desv_est": 0.0
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 14.2162,
+        "mediana": 14.1255,
+        "desv_est": 0.3976
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 14.4392,
+        "mediana": 14.3438,
+        "desv_est": 0.4084
+      },
+      "tiempo_total_ms": {
+        "promedio": 1443.9191,
+        "mediana": 1434.3829,
+        "desv_est": 40.8419
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 2,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 121.2,
+        "mediana": 122.0,
+        "desv_est": 16.4225
+      },
+      "miss": {
+        "promedio": 878.8,
+        "mediana": 878.0,
+        "desv_est": 16.4225
+      },
+      "hit_rate_pct": {
+        "promedio": 12.12,
+        "mediana": 12.2,
+        "desv_est": 1.6423
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.3678,
+        "mediana": 1.3874,
+        "desv_est": 0.0974
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.7786,
+        "mediana": 0.7452,
+        "desv_est": 0.1004
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.6316,
+        "mediana": 1.4822,
+        "desv_est": 0.2975
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 18.8453,
+        "mediana": 19.5036,
+        "desv_est": 1.1412
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 17.0091,
+        "mediana": 17.3938,
+        "desv_est": 1.0054
+      },
+      "tiempo_total_ms": {
+        "promedio": 17.0091,
+        "mediana": 17.3938,
+        "desv_est": 1.0054
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 2,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 1232.0,
+        "mediana": 1208.0,
+        "desv_est": 44.7269
+      },
+      "miss": {
+        "promedio": 8768.0,
+        "mediana": 8792.0,
+        "desv_est": 44.7269
+      },
+      "hit_rate_pct": {
+        "promedio": 12.32,
+        "mediana": 12.08,
+        "desv_est": 0.4473
+      },
+      "tiempo_lectura_us": {
+        "promedio": 2.8068,
+        "mediana": 2.997,
+        "desv_est": 0.9207
+      },
+      "tiempo_escritura_us": {
+        "promedio": 1.5599,
+        "mediana": 1.7452,
+        "desv_est": 0.4913
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 3.0719,
+        "mediana": 2.5844,
+        "desv_est": 1.4903
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 35.1636,
+        "mediana": 39.5476,
+        "desv_est": 9.9107
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 31.7525,
+        "mediana": 35.8799,
+        "desv_est": 9.0721
+      },
+      "tiempo_total_ms": {
+        "promedio": 317.5248,
+        "mediana": 358.7994,
+        "desv_est": 90.7208
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 2,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 12188.8,
+        "mediana": 12185.0,
+        "desv_est": 58.2898
+      },
+      "miss": {
+        "promedio": 87811.2,
+        "mediana": 87815.0,
+        "desv_est": 58.2898
+      },
+      "hit_rate_pct": {
+        "promedio": 12.1888,
+        "mediana": 12.185,
+        "desv_est": 0.0583
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.5723,
+        "mediana": 1.5712,
+        "desv_est": 0.2614
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.8968,
+        "mediana": 0.8842,
+        "desv_est": 0.1777
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.7772,
+        "mediana": 1.8009,
+        "desv_est": 0.3107
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 21.8193,
+        "mediana": 21.5939,
+        "desv_est": 3.8381
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 19.6765,
+        "mediana": 19.4912,
+        "desv_est": 3.4537
+      },
+      "tiempo_total_ms": {
+        "promedio": 1967.6466,
+        "mediana": 1949.1235,
+        "desv_est": 345.3681
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 8,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 417.0,
+        "mediana": 415.0,
+        "desv_est": 27.2855
+      },
+      "miss": {
+        "promedio": 583.0,
+        "mediana": 585.0,
+        "desv_est": 27.2855
+      },
+      "hit_rate_pct": {
+        "promedio": 41.7,
+        "mediana": 41.5,
+        "desv_est": 2.7286
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.2674,
+        "mediana": 1.2572,
+        "desv_est": 0.1636
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.8385,
+        "mediana": 0.7629,
+        "desv_est": 0.1766
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.3244,
+        "mediana": 1.3274,
+        "desv_est": 0.1533
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 19.3231,
+        "mediana": 19.7601,
+        "desv_est": 2.4157
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 12.0928,
+        "mediana": 12.2898,
+        "desv_est": 1.8383
+      },
+      "tiempo_total_ms": {
+        "promedio": 12.0928,
+        "mediana": 12.2898,
+        "desv_est": 1.8383
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 8,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 4196.2,
+        "mediana": 4168.0,
+        "desv_est": 74.1937
+      },
+      "miss": {
+        "promedio": 5803.8,
+        "mediana": 5832.0,
+        "desv_est": 74.1937
+      },
+      "hit_rate_pct": {
+        "promedio": 41.962,
+        "mediana": 41.68,
+        "desv_est": 0.7419
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.2168,
+        "mediana": 1.1839,
+        "desv_est": 0.0792
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.7853,
+        "mediana": 0.7636,
+        "desv_est": 0.0502
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.3034,
+        "mediana": 1.269,
+        "desv_est": 0.1028
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 18.5576,
+        "mediana": 18.7077,
+        "desv_est": 1.191
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 11.5592,
+        "mediana": 11.4775,
+        "desv_est": 0.7173
+      },
+      "tiempo_total_ms": {
+        "promedio": 115.5916,
+        "mediana": 114.7749,
+        "desv_est": 7.1734
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 8,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 42192.0,
+        "mediana": 42151.0,
+        "desv_est": 92.8493
+      },
+      "miss": {
+        "promedio": 57808.0,
+        "mediana": 57849.0,
+        "desv_est": 92.8493
+      },
+      "hit_rate_pct": {
+        "promedio": 42.192,
+        "mediana": 42.151,
+        "desv_est": 0.0928
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.2371,
+        "mediana": 1.2014,
+        "desv_est": 0.1114
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.8034,
+        "mediana": 0.8002,
+        "desv_est": 0.0748
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.3145,
+        "mediana": 1.2779,
+        "desv_est": 0.109
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 18.8822,
+        "mediana": 18.4593,
+        "desv_est": 1.5433
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 11.708,
+        "mediana": 11.4541,
+        "desv_est": 0.943
+      },
+      "tiempo_total_ms": {
+        "promedio": 1170.7961,
+        "mediana": 1145.4115,
+        "desv_est": 94.297
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 32,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 907.6,
+        "mediana": 904.0,
+        "desv_est": 9.5026
+      },
+      "miss": {
+        "promedio": 92.4,
+        "mediana": 96.0,
+        "desv_est": 9.5026
+      },
+      "hit_rate_pct": {
+        "promedio": 90.76,
+        "mediana": 90.4,
+        "desv_est": 0.9503
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.1329,
+        "mediana": 1.206,
+        "desv_est": 0.2007
+      },
+      "tiempo_escritura_us": {
+        "promedio": 1.0793,
+        "mediana": 1.2665,
+        "desv_est": 0.4089
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.196,
+        "mediana": 1.2716,
+        "desv_est": 0.2162
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 26.082,
+        "mediana": 29.8718,
+        "desv_est": 7.9995
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 3.7008,
+        "mediana": 3.6764,
+        "desv_est": 0.981
+      },
+      "tiempo_total_ms": {
+        "promedio": 3.7008,
+        "mediana": 3.6764,
+        "desv_est": 0.981
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 32,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 9259.0,
+        "mediana": 9287.0,
+        "desv_est": 57.4413
+      },
+      "miss": {
+        "promedio": 741.0,
+        "mediana": 713.0,
+        "desv_est": 57.4413
+      },
+      "hit_rate_pct": {
+        "promedio": 92.59,
+        "mediana": 92.87,
+        "desv_est": 0.5744
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.0003,
+        "mediana": 0.9509,
+        "desv_est": 0.1292
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.9599,
+        "mediana": 0.8375,
+        "desv_est": 0.2769
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.0583,
+        "mediana": 0.9829,
+        "desv_est": 0.1389
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 21.2328,
+        "mediana": 18.8818,
+        "desv_est": 5.1927
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 2.7511,
+        "mediana": 2.4606,
+        "desv_est": 0.5637
+      },
+      "tiempo_total_ms": {
+        "promedio": 27.5106,
+        "mediana": 24.6059,
+        "desv_est": 5.6372
+      }
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 32,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 92793.6,
+        "mediana": 92801.0,
+        "desv_est": 87.3516
+      },
+      "miss": {
+        "promedio": 7206.4,
+        "mediana": 7199.0,
+        "desv_est": 87.3516
+      },
+      "hit_rate_pct": {
+        "promedio": 92.7936,
+        "mediana": 92.801,
+        "desv_est": 0.0874
+      },
+      "tiempo_lectura_us": {
+        "promedio": 0.8862,
+        "mediana": 0.8791,
+        "desv_est": 0.0259
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.7239,
+        "mediana": 0.7174,
+        "desv_est": 0.0381
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 0.9456,
+        "mediana": 0.9376,
+        "desv_est": 0.0261
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 16.3256,
+        "mediana": 16.0519,
+        "desv_est": 0.5738
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 2.2307,
+        "mediana": 2.2025,
+        "desv_est": 0.061
+      },
+      "tiempo_total_ms": {
+        "promedio": 223.0728,
+        "mediana": 220.247,
+        "desv_est": 6.1029
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 2,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 121.6,
+        "mediana": 120.0,
+        "desv_est": 15.6939
+      },
+      "miss": {
+        "promedio": 878.4,
+        "mediana": 880.0,
+        "desv_est": 15.6939
+      },
+      "hit_rate_pct": {
+        "promedio": 12.16,
+        "mediana": 12.0,
+        "desv_est": 1.5694
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.3366,
+        "mediana": 1.3941,
+        "desv_est": 0.1477
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.7456,
+        "mediana": 0.76,
+        "desv_est": 0.0517
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.5518,
+        "mediana": 1.5331,
+        "desv_est": 0.1897
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 18.2229,
+        "mediana": 18.4653,
+        "desv_est": 1.4974
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 16.4503,
+        "mediana": 16.9199,
+        "desv_est": 1.4313
+      },
+      "tiempo_total_ms": {
+        "promedio": 16.4503,
+        "mediana": 16.9199,
+        "desv_est": 1.4313
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 2,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 1247.6,
+        "mediana": 1227.0,
+        "desv_est": 44.2583
+      },
+      "miss": {
+        "promedio": 8752.4,
+        "mediana": 8773.0,
+        "desv_est": 44.2583
+      },
+      "hit_rate_pct": {
+        "promedio": 12.476,
+        "mediana": 12.27,
+        "desv_est": 0.4426
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.258,
+        "mediana": 1.225,
+        "desv_est": 0.0696
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.6652,
+        "mediana": 0.6456,
+        "desv_est": 0.0468
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.5169,
+        "mediana": 1.494,
+        "desv_est": 0.092
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 16.9207,
+        "mediana": 16.443,
+        "desv_est": 0.9014
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 15.2267,
+        "mediana": 14.8389,
+        "desv_est": 0.8264
+      },
+      "tiempo_total_ms": {
+        "promedio": 152.2672,
+        "mediana": 148.3891,
+        "desv_est": 8.2641
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 2,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 12327.4,
+        "mediana": 12333.0,
+        "desv_est": 63.932
+      },
+      "miss": {
+        "promedio": 87672.6,
+        "mediana": 87667.0,
+        "desv_est": 63.932
+      },
+      "hit_rate_pct": {
+        "promedio": 12.3274,
+        "mediana": 12.333,
+        "desv_est": 0.0639
+      },
+      "tiempo_lectura_us": {
+        "promedio": 4.0399,
+        "mediana": 2.741,
+        "desv_est": 2.8691
+      },
+      "tiempo_escritura_us": {
+        "promedio": 2.3416,
+        "mediana": 1.5373,
+        "desv_est": 1.7411
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 4.9394,
+        "mediana": 2.9917,
+        "desv_est": 3.9958
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 54.3821,
+        "mediana": 36.9255,
+        "desv_est": 37.9038
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 49.0382,
+        "mediana": 33.1953,
+        "desv_est": 34.2371
+      },
+      "tiempo_total_ms": {
+        "promedio": 4903.8196,
+        "mediana": 3319.5297,
+        "desv_est": 3423.7077
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 8,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 446.4,
+        "mediana": 450.0,
+        "desv_est": 36.1428
+      },
+      "miss": {
+        "promedio": 553.6,
+        "mediana": 550.0,
+        "desv_est": 36.1428
+      },
+      "hit_rate_pct": {
+        "promedio": 44.64,
+        "mediana": 45.0,
+        "desv_est": 3.6143
+      },
+      "tiempo_lectura_us": {
+        "promedio": 7.9308,
+        "mediana": 6.1165,
+        "desv_est": 4.6384
+      },
+      "tiempo_escritura_us": {
+        "promedio": 3.7412,
+        "mediana": 3.7169,
+        "desv_est": 0.5122
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 7.3888,
+        "mediana": 6.7151,
+        "desv_est": 2.6359
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 112.9746,
+        "mediana": 109.3832,
+        "desv_est": 24.0
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 67.5963,
+        "mediana": 64.1525,
+        "desv_est": 15.7822
+      },
+      "tiempo_total_ms": {
+        "promedio": 67.5963,
+        "mediana": 64.1525,
+        "desv_est": 15.7822
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 8,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 4502.6,
+        "mediana": 4454.0,
+        "desv_est": 88.8808
+      },
+      "miss": {
+        "promedio": 5497.4,
+        "mediana": 5546.0,
+        "desv_est": 88.8808
+      },
+      "hit_rate_pct": {
+        "promedio": 45.026,
+        "mediana": 44.54,
+        "desv_est": 0.8888
+      },
+      "tiempo_lectura_us": {
+        "promedio": 6.9389,
+        "mediana": 6.1108,
+        "desv_est": 2.0652
+      },
+      "tiempo_escritura_us": {
+        "promedio": 4.3601,
+        "mediana": 4.8049,
+        "desv_est": 1.163
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 6.4735,
+        "mediana": 6.0489,
+        "desv_est": 1.7558
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 97.1891,
+        "mediana": 91.3705,
+        "desv_est": 15.6386
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 57.642,
+        "mediana": 55.5033,
+        "desv_est": 9.3203
+      },
+      "tiempo_total_ms": {
+        "promedio": 576.4196,
+        "mediana": 555.0332,
+        "desv_est": 93.2034
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 8,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 45044.0,
+        "mediana": 45065.0,
+        "desv_est": 128.872
+      },
+      "miss": {
+        "promedio": 54956.0,
+        "mediana": 54935.0,
+        "desv_est": 128.872
+      },
+      "hit_rate_pct": {
+        "promedio": 45.044,
+        "mediana": 45.065,
+        "desv_est": 0.1289
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.6571,
+        "mediana": 1.2901,
+        "desv_est": 0.7176
+      },
+      "tiempo_escritura_us": {
+        "promedio": 1.0383,
+        "mediana": 0.8244,
+        "desv_est": 0.4296
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.8041,
+        "mediana": 1.408,
+        "desv_est": 0.7753
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 24.1947,
+        "mediana": 19.0787,
+        "desv_est": 10.3456
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 14.4946,
+        "mediana": 11.4466,
+        "desv_est": 6.1719
+      },
+      "tiempo_total_ms": {
+        "promedio": 1449.4617,
+        "mediana": 1144.6634,
+        "desv_est": 617.1866
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 32,
+      "carga_trabajo": 1000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 941.8,
+        "mediana": 941.0,
+        "desv_est": 8.1363
+      },
+      "miss": {
+        "promedio": 58.2,
+        "mediana": 59.0,
+        "desv_est": 8.1363
+      },
+      "hit_rate_pct": {
+        "promedio": 94.18,
+        "mediana": 94.1,
+        "desv_est": 0.8136
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.0364,
+        "mediana": 0.9945,
+        "desv_est": 0.115
+      },
+      "tiempo_escritura_us": {
+        "promedio": 1.5384,
+        "mediana": 1.1372,
+        "desv_est": 1.0618
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.0879,
+        "mediana": 1.0501,
+        "desv_est": 0.1128
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 22.8384,
+        "mediana": 21.2667,
+        "desv_est": 5.5968
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 2.5484,
+        "mediana": 2.5669,
+        "desv_est": 0.2949
+      },
+      "tiempo_total_ms": {
+        "promedio": 2.5484,
+        "mediana": 2.5669,
+        "desv_est": 0.2949
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 32,
+      "carga_trabajo": 10000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 9636.4,
+        "mediana": 9649.0,
+        "desv_est": 25.3634
+      },
+      "miss": {
+        "promedio": 363.6,
+        "mediana": 351.0,
+        "desv_est": 25.3634
+      },
+      "hit_rate_pct": {
+        "promedio": 96.364,
+        "mediana": 96.49,
+        "desv_est": 0.2536
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.188,
+        "mediana": 1.1256,
+        "desv_est": 0.2054
+      },
+      "tiempo_escritura_us": {
+        "promedio": 1.2603,
+        "mediana": 1.1888,
+        "desv_est": 0.4139
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.2519,
+        "mediana": 1.1915,
+        "desv_est": 0.2031
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 27.5059,
+        "mediana": 23.6637,
+        "desv_est": 10.9768
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 2.4361,
+        "mediana": 2.1384,
+        "desv_est": 0.6603
+      },
+      "tiempo_total_ms": {
+        "promedio": 24.3614,
+        "mediana": 21.3838,
+        "desv_est": 6.6035
+      }
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 32,
+      "carga_trabajo": 100000,
+      "repeticiones": 5,
+      "hits": {
+        "promedio": 96713.8,
+        "mediana": 96696.0,
+        "desv_est": 38.5772
+      },
+      "miss": {
+        "promedio": 3286.2,
+        "mediana": 3304.0,
+        "desv_est": 38.5772
+      },
+      "hit_rate_pct": {
+        "promedio": 96.7138,
+        "mediana": 96.696,
+        "desv_est": 0.0386
+      },
+      "tiempo_lectura_us": {
+        "promedio": 1.0815,
+        "mediana": 1.0679,
+        "desv_est": 0.0546
+      },
+      "tiempo_escritura_us": {
+        "promedio": 0.9215,
+        "mediana": 0.8633,
+        "desv_est": 0.1186
+      },
+      "tiempo_en_hit_us": {
+        "promedio": 1.1487,
+        "mediana": 1.134,
+        "desv_est": 0.0555
+      },
+      "tiempo_en_miss_us": {
+        "promedio": 19.8717,
+        "mediana": 18.5099,
+        "desv_est": 2.7989
+      },
+      "tiempo_respuesta_general_us": {
+        "promedio": 1.9642,
+        "mediana": 1.8916,
+        "desv_est": 0.155
+      },
+      "tiempo_total_ms": {
+        "promedio": 196.4215,
+        "mediana": 189.1622,
+        "desv_est": 15.5043
+      }
+    }
+  ],
+  "pruebas_significancia": {
+    "n_pares_totales": 45,
+    "friedman_3_modos": {
+      "chi2": 4.0444,
+      "p_valor": 0.132361,
+      "significativo_alpha_0_05": false
+    },
+    "wilcoxon_sin_cache_vs_fifo": {
+      "estadistico_w": 278.0,
+      "p_valor": 0.006149407,
+      "significativo_alpha_0_05": true
+    },
+    "wilcoxon_sin_cache_vs_lru": {
+      "estadistico_w": 463.0,
+      "p_valor": 0.5457123,
+      "significativo_alpha_0_05": false
+    },
+    "wilcoxon_fifo_vs_lru": {
+      "estadistico_w": 422.0,
+      "p_valor": 0.2865818,
+      "significativo_alpha_0_05": false
+    },
+    "mejoras_por_combinacion": [
+      {
+        "capacidad_slots": 2,
+        "carga_trabajo": 1000,
+        "mejora_fifo_vs_sin_cache_pct": -7.65,
+        "mejora_lru_vs_sin_cache_pct": -4.72,
+        "mejora_lru_vs_fifo_pct": 2.72
+      },
+      {
+        "capacidad_slots": 2,
+        "carga_trabajo": 10000,
+        "mejora_fifo_vs_sin_cache_pct": -136.79,
+        "mejora_lru_vs_sin_cache_pct": 2.07,
+        "mejora_lru_vs_fifo_pct": 58.64
+      },
+      {
+        "capacidad_slots": 2,
+        "carga_trabajo": 100000,
+        "mejora_fifo_vs_sin_cache_pct": -35.89,
+        "mejora_lru_vs_sin_cache_pct": -131.43,
+        "mejora_lru_vs_fifo_pct": -70.31
+      },
+      {
+        "capacidad_slots": 8,
+        "carga_trabajo": 1000,
+        "mejora_fifo_vs_sin_cache_pct": 23.94,
+        "mejora_lru_vs_sin_cache_pct": -297.05,
+        "mejora_lru_vs_fifo_pct": -422.0
+      },
+      {
+        "capacidad_slots": 8,
+        "carga_trabajo": 10000,
+        "mejora_fifo_vs_sin_cache_pct": 24.26,
+        "mejora_lru_vs_sin_cache_pct": -266.29,
+        "mejora_lru_vs_fifo_pct": -383.58
+      },
+      {
+        "capacidad_slots": 8,
+        "carga_trabajo": 100000,
+        "mejora_fifo_vs_sin_cache_pct": 20.15,
+        "mejora_lru_vs_sin_cache_pct": 20.2,
+        "mejora_lru_vs_fifo_pct": 0.07
+      },
+      {
+        "capacidad_slots": 32,
+        "carga_trabajo": 1000,
+        "mejora_fifo_vs_sin_cache_pct": 77.25,
+        "mejora_lru_vs_sin_cache_pct": 84.11,
+        "mejora_lru_vs_fifo_pct": 30.18
+      },
+      {
+        "capacidad_slots": 32,
+        "carga_trabajo": 10000,
+        "mejora_fifo_vs_sin_cache_pct": 83.76,
+        "mejora_lru_vs_sin_cache_pct": 85.89,
+        "mejora_lru_vs_fifo_pct": 13.09
+      },
+      {
+        "capacidad_slots": 32,
+        "carga_trabajo": 100000,
+        "mejora_fifo_vs_sin_cache_pct": 84.65,
+        "mejora_lru_vs_sin_cache_pct": 86.81,
+        "mejora_lru_vs_fifo_pct": 14.11
+      }
+    ]
+  }
+}

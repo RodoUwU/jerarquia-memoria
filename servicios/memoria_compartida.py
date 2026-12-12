@@ -16,19 +16,15 @@ Implementa dos contextos complementarios con procesos independientes (`multiproc
 """
 
 from __future__ import annotations
-
 import io
 import json
 import multiprocessing as mp
 import os
 from multiprocessing import shared_memory
 from typing import Any, Dict, List
-
 import pandas as pd
-
 from config import ARCHIVOS_EGRESOS, FILES_DIR, STORE_DIR
 from kax_adapter import KaxManager
-
 
 def _proceso_analizador_ipc(
     cola_metadatos: mp.Queue,

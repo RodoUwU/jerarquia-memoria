@@ -1,0 +1,224 @@
+{
+  "n_combinaciones": 21,
+  "overhead_sha256_nativo_us": 0.8282,
+  "overhead_sha256_docker_us": 0.8352,
+  "overhead_docker_mediano_pct": -15.48,
+  "overhead_docker_promedio_pct": -11.9,
+  "wilcoxon_nativo_vs_docker": {
+    "estadistico_w": 79.0,
+    "p_valor": 0.2156801,
+    "significativo_alpha_0_05": false
+  },
+  "detalle_21_combinaciones": [
+    {
+      "algoritmo": "N/A",
+      "capacidad_slots": 0,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 22.6542,
+      "docker_resp_mediana_us": 18.6239,
+      "nativo_total_ms": 22.6542,
+      "docker_total_ms": 18.6239,
+      "overhead_docker_pct": -17.79
+    },
+    {
+      "algoritmo": "N/A",
+      "capacidad_slots": 0,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 14.8411,
+      "docker_resp_mediana_us": 16.8018,
+      "nativo_total_ms": 148.4108,
+      "docker_total_ms": 168.018,
+      "overhead_docker_pct": 13.21
+    },
+    {
+      "algoritmo": "N/A",
+      "capacidad_slots": 0,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 14.4653,
+      "docker_resp_mediana_us": 17.2608,
+      "nativo_total_ms": 1446.532,
+      "docker_total_ms": 1726.0799,
+      "overhead_docker_pct": 19.33
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 2,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 16.5121,
+      "docker_resp_mediana_us": 20.92,
+      "nativo_total_ms": 16.5121,
+      "docker_total_ms": 20.92,
+      "overhead_docker_pct": 26.69
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 2,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 15.7651,
+      "docker_resp_mediana_us": 18.43,
+      "nativo_total_ms": 157.6513,
+      "docker_total_ms": 184.3,
+      "overhead_docker_pct": 16.9
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 2,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 15.7792,
+      "docker_resp_mediana_us": 18.1886,
+      "nativo_total_ms": 1577.9154,
+      "docker_total_ms": 1818.8628,
+      "overhead_docker_pct": 15.27
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 8,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 12.1922,
+      "docker_resp_mediana_us": 13.8262,
+      "nativo_total_ms": 12.1922,
+      "docker_total_ms": 13.8262,
+      "overhead_docker_pct": 13.4
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 8,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 10.567,
+      "docker_resp_mediana_us": 12.3404,
+      "nativo_total_ms": 105.6696,
+      "docker_total_ms": 123.4039,
+      "overhead_docker_pct": 16.78
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 8,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 12.5805,
+      "docker_resp_mediana_us": 12.2114,
+      "nativo_total_ms": 1258.0547,
+      "docker_total_ms": 1221.1432,
+      "overhead_docker_pct": -2.93
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 32,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 3.1202,
+      "docker_resp_mediana_us": 3.3818,
+      "nativo_total_ms": 3.1202,
+      "docker_total_ms": 3.3818,
+      "overhead_docker_pct": 8.38
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 32,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 3.5014,
+      "docker_resp_mediana_us": 3.2069,
+      "nativo_total_ms": 35.0144,
+      "docker_total_ms": 32.0688,
+      "overhead_docker_pct": -8.41
+    },
+    {
+      "algoritmo": "FIFO",
+      "capacidad_slots": 32,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 4.5655,
+      "docker_resp_mediana_us": 3.0124,
+      "nativo_total_ms": 456.5512,
+      "docker_total_ms": 301.2424,
+      "overhead_docker_pct": -34.02
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 2,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 41.9756,
+      "docker_resp_mediana_us": 20.0304,
+      "nativo_total_ms": 41.9756,
+      "docker_total_ms": 20.0304,
+      "overhead_docker_pct": -52.28
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 2,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 23.5633,
+      "docker_resp_mediana_us": 18.2279,
+      "nativo_total_ms": 235.6327,
+      "docker_total_ms": 182.2794,
+      "overhead_docker_pct": -22.64
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 2,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 25.2519,
+      "docker_resp_mediana_us": 17.676,
+      "nativo_total_ms": 2525.1944,
+      "docker_total_ms": 1767.603,
+      "overhead_docker_pct": -30.0
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 8,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 33.6671,
+      "docker_resp_mediana_us": 13.1652,
+      "nativo_total_ms": 33.6671,
+      "docker_total_ms": 13.1652,
+      "overhead_docker_pct": -60.9
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 8,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 29.7324,
+      "docker_resp_mediana_us": 12.1074,
+      "nativo_total_ms": 297.324,
+      "docker_total_ms": 121.0745,
+      "overhead_docker_pct": -59.28
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 8,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 16.751,
+      "docker_resp_mediana_us": 11.7689,
+      "nativo_total_ms": 1675.0951,
+      "docker_total_ms": 1176.8941,
+      "overhead_docker_pct": -29.74
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 32,
+      "carga_trabajo": 1000,
+      "nativo_resp_mediana_us": 3.8564,
+      "docker_resp_mediana_us": 2.867,
+      "nativo_total_ms": 3.8564,
+      "docker_total_ms": 2.867,
+      "overhead_docker_pct": -25.66
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 32,
+      "carga_trabajo": 10000,
+      "nativo_resp_mediana_us": 2.9998,
+      "docker_resp_mediana_us": 2.5355,
+      "nativo_total_ms": 29.9983,
+      "docker_total_ms": 25.3551,
+      "overhead_docker_pct": -15.48
+    },
+    {
+      "algoritmo": "LRU",
+      "capacidad_slots": 32,
+      "carga_trabajo": 100000,
+      "nativo_resp_mediana_us": 2.8909,
+      "docker_resp_mediana_us": 2.2946,
+      "nativo_total_ms": 289.0865,
+      "docker_total_ms": 229.4576,
+      "overhead_docker_pct": -20.63
+    }
+  ]
+}
