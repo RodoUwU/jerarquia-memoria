@@ -1,0 +1,1004 @@
+{
+  "fecha_ejecucion": "2026-12-16T10:15:21",
+  "chord_url": "http://148.247.204.71:8000",
+  "cache_chord_solicitada": "none",
+  "descargas_chord_get": [
+    {
+      "operacion": "GET",
+      "status_code": 200,
+      "name": "Egresos2023_X60_X84.csv",
+      "cache_solicitada": "none",
+      "size": 632675,
+      "owner": "148.247.204.119:7000",
+      "hops": 1,
+      "cache_hit": "false",
+      "latencia_ms": 372.166,
+      "ruta_local": "/mnt/c/Users/fotoc/OneDrive/Escritorio/programas/proyecto_jerarquia_memoria_x60_x84/store/chord_downloads/Egresos2023_X60_X84.csv"
+    },
+    {
+      "operacion": "GET",
+      "status_code": 200,
+      "name": "Egresos2024_X60_X84.csv",
+      "cache_solicitada": "none",
+      "size": 736496,
+      "owner": "148.247.204.212:7000",
+      "hops": 0,
+      "cache_hit": "false",
+      "latencia_ms": 192.682,
+      "ruta_local": "/mnt/c/Users/fotoc/OneDrive/Escritorio/programas/proyecto_jerarquia_memoria_x60_x84/store/chord_downloads/Egresos2024_X60_X84.csv"
+    },
+    {
+      "operacion": "GET",
+      "status_code": 200,
+      "name": "Egresos2025_X60_X84.csv",
+      "cache_solicitada": "none",
+      "size": 908382,
+      "owner": "148.247.204.212:7000",
+      "hops": 0,
+      "cache_hit": "false",
+      "latencia_ms": 186.688,
+      "ruta_local": "/mnt/c/Users/fotoc/OneDrive/Escritorio/programas/proyecto_jerarquia_memoria_x60_x84/store/chord_downloads/Egresos2025_X60_X84.csv"
+    },
+    {
+      "operacion": "GET",
+      "status_code": 200,
+      "name": "mortality_suicidios_X60_X84.csv",
+      "cache_solicitada": "none",
+      "size": 59897645,
+      "owner": "148.247.204.174:7000",
+      "hops": 1,
+      "cache_hit": "false",
+      "latencia_ms": 10694.196,
+      "ruta_local": "/mnt/c/Users/fotoc/OneDrive/Escritorio/programas/proyecto_jerarquia_memoria_x60_x84/store/chord_downloads/mortality_suicidios_X60_X84.csv"
+    }
+  ],
+  "sqlalchemy": {
+    "ruta_db": "/mnt/c/Users/fotoc/OneDrive/Escritorio/programas/proyecto_jerarquia_memoria_x60_x84/store/salud_x60_x84.db",
+    "total_egresos_cargados": 12465,
+    "total_mortalidad_cargados": 685465,
+    "tiempo_carga_db_ms": 18633.748
+  },
+  "informe_egresos": {
+    "rango_causas": "X60-X80",
+    "filtro_anio": null,
+    "filtro_causa": null,
+    "tiempo_consulta_sqlalchemy_ms": 65.504,
+    "total_egresos_filtrados": 11809,
+    "totales_por_anio": {
+      "2023": 3334,
+      "2024": 3816,
+      "2025": 4659
+    },
+    "top_causas": [
+      {
+        "causa_cie3": "X64",
+        "total_egresos": 3219
+      },
+      {
+        "causa_cie3": "X61",
+        "total_egresos": 2442
+      },
+      {
+        "causa_cie3": "X78",
+        "total_egresos": 1385
+      },
+      {
+        "causa_cie3": "X60",
+        "total_egresos": 1221
+      },
+      {
+        "causa_cie3": "X68",
+        "total_egresos": 1044
+      },
+      {
+        "causa_cie3": "X70",
+        "total_egresos": 880
+      },
+      {
+        "causa_cie3": "X69",
+        "total_egresos": 507
+      },
+      {
+        "causa_cie3": "X62",
+        "total_egresos": 256
+      },
+      {
+        "causa_cie3": "X63",
+        "total_egresos": 196
+      },
+      {
+        "causa_cie3": "X80",
+        "total_egresos": 159
+      }
+    ],
+    "totales_por_causa": [
+      {
+        "causa_cie3": "X64",
+        "total_egresos": 3219
+      },
+      {
+        "causa_cie3": "X61",
+        "total_egresos": 2442
+      },
+      {
+        "causa_cie3": "X78",
+        "total_egresos": 1385
+      },
+      {
+        "causa_cie3": "X60",
+        "total_egresos": 1221
+      },
+      {
+        "causa_cie3": "X68",
+        "total_egresos": 1044
+      },
+      {
+        "causa_cie3": "X70",
+        "total_egresos": 880
+      },
+      {
+        "causa_cie3": "X69",
+        "total_egresos": 507
+      },
+      {
+        "causa_cie3": "X62",
+        "total_egresos": 256
+      },
+      {
+        "causa_cie3": "X63",
+        "total_egresos": 196
+      },
+      {
+        "causa_cie3": "X80",
+        "total_egresos": 159
+      },
+      {
+        "causa_cie3": "X79",
+        "total_egresos": 84
+      },
+      {
+        "causa_cie3": "X65",
+        "total_egresos": 83
+      },
+      {
+        "causa_cie3": "X66",
+        "total_egresos": 79
+      },
+      {
+        "causa_cie3": "X74",
+        "total_egresos": 63
+      },
+      {
+        "causa_cie3": "X76",
+        "total_egresos": 57
+      },
+      {
+        "causa_cie3": "X72",
+        "total_egresos": 45
+      },
+      {
+        "causa_cie3": "X67",
+        "total_egresos": 39
+      },
+      {
+        "causa_cie3": "X75",
+        "total_egresos": 18
+      },
+      {
+        "causa_cie3": "X71",
+        "total_egresos": 13
+      },
+      {
+        "causa_cie3": "X73",
+        "total_egresos": 13
+      },
+      {
+        "causa_cie3": "X77",
+        "total_egresos": 6
+      }
+    ],
+    "detalle_anio_causa": [
+      {
+        "anio": 2023,
+        "causa_cie3": "X60",
+        "egresos": 321,
+        "hombres": 75,
+        "mujeres": 246,
+        "edad_promedio": 22.66,
+        "estancia_promedio_dias": 2.92,
+        "porcentaje_en_anio": 9.63
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X61",
+        "egresos": 711,
+        "hombres": 141,
+        "mujeres": 570,
+        "edad_promedio": 25.56,
+        "estancia_promedio_dias": 2.61,
+        "porcentaje_en_anio": 21.33
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X62",
+        "egresos": 76,
+        "hombres": 45,
+        "mujeres": 31,
+        "edad_promedio": 31.93,
+        "estancia_promedio_dias": 3.61,
+        "porcentaje_en_anio": 2.28
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X63",
+        "egresos": 33,
+        "hombres": 12,
+        "mujeres": 21,
+        "edad_promedio": 26.03,
+        "estancia_promedio_dias": 2.21,
+        "porcentaje_en_anio": 0.99
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X64",
+        "egresos": 944,
+        "hombres": 217,
+        "mujeres": 727,
+        "edad_promedio": 23.84,
+        "estancia_promedio_dias": 3.26,
+        "porcentaje_en_anio": 28.31
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X65",
+        "egresos": 14,
+        "hombres": 8,
+        "mujeres": 6,
+        "edad_promedio": 30.29,
+        "estancia_promedio_dias": 2.5,
+        "porcentaje_en_anio": 0.42
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X66",
+        "egresos": 22,
+        "hombres": 9,
+        "mujeres": 13,
+        "edad_promedio": 26.09,
+        "estancia_promedio_dias": 1.77,
+        "porcentaje_en_anio": 0.66
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X67",
+        "egresos": 8,
+        "hombres": 3,
+        "mujeres": 5,
+        "edad_promedio": 22.75,
+        "estancia_promedio_dias": 2.12,
+        "porcentaje_en_anio": 0.24
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X68",
+        "egresos": 352,
+        "hombres": 192,
+        "mujeres": 159,
+        "edad_promedio": 31.85,
+        "estancia_promedio_dias": 2.72,
+        "porcentaje_en_anio": 10.56
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X69",
+        "egresos": 132,
+        "hombres": 59,
+        "mujeres": 73,
+        "edad_promedio": 28.25,
+        "estancia_promedio_dias": 4.85,
+        "porcentaje_en_anio": 3.96
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X70",
+        "egresos": 234,
+        "hombres": 161,
+        "mujeres": 73,
+        "edad_promedio": 29.12,
+        "estancia_promedio_dias": 4.14,
+        "porcentaje_en_anio": 7.02
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X71",
+        "egresos": 4,
+        "hombres": 3,
+        "mujeres": 1,
+        "edad_promedio": 30.0,
+        "estancia_promedio_dias": 2.0,
+        "porcentaje_en_anio": 0.12
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X72",
+        "egresos": 12,
+        "hombres": 8,
+        "mujeres": 4,
+        "edad_promedio": 34.33,
+        "estancia_promedio_dias": 6.5,
+        "porcentaje_en_anio": 0.36
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X73",
+        "egresos": 7,
+        "hombres": 7,
+        "mujeres": 0,
+        "edad_promedio": 35.43,
+        "estancia_promedio_dias": 10.29,
+        "porcentaje_en_anio": 0.21
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X74",
+        "egresos": 28,
+        "hombres": 23,
+        "mujeres": 5,
+        "edad_promedio": 33.07,
+        "estancia_promedio_dias": 4.46,
+        "porcentaje_en_anio": 0.84
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X75",
+        "egresos": 4,
+        "hombres": 4,
+        "mujeres": 0,
+        "edad_promedio": 29.0,
+        "estancia_promedio_dias": 4.75,
+        "porcentaje_en_anio": 0.12
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X76",
+        "egresos": 17,
+        "hombres": 14,
+        "mujeres": 3,
+        "edad_promedio": 38.18,
+        "estancia_promedio_dias": 5.88,
+        "porcentaje_en_anio": 0.51
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X78",
+        "egresos": 342,
+        "hombres": 228,
+        "mujeres": 114,
+        "edad_promedio": 31.83,
+        "estancia_promedio_dias": 3.35,
+        "porcentaje_en_anio": 10.26
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X79",
+        "egresos": 20,
+        "hombres": 12,
+        "mujeres": 8,
+        "edad_promedio": 38.65,
+        "estancia_promedio_dias": 4.15,
+        "porcentaje_en_anio": 0.6
+      },
+      {
+        "anio": 2023,
+        "causa_cie3": "X80",
+        "egresos": 53,
+        "hombres": 30,
+        "mujeres": 23,
+        "edad_promedio": 31.85,
+        "estancia_promedio_dias": 10.28,
+        "porcentaje_en_anio": 1.59
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X60",
+        "egresos": 408,
+        "hombres": 100,
+        "mujeres": 308,
+        "edad_promedio": 22.17,
+        "estancia_promedio_dias": 3.34,
+        "porcentaje_en_anio": 10.69
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X61",
+        "egresos": 814,
+        "hombres": 214,
+        "mujeres": 600,
+        "edad_promedio": 25.23,
+        "estancia_promedio_dias": 3.38,
+        "porcentaje_en_anio": 21.33
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X62",
+        "egresos": 80,
+        "hombres": 54,
+        "mujeres": 26,
+        "edad_promedio": 28.15,
+        "estancia_promedio_dias": 8.46,
+        "porcentaje_en_anio": 2.1
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X63",
+        "egresos": 45,
+        "hombres": 20,
+        "mujeres": 25,
+        "edad_promedio": 26.09,
+        "estancia_promedio_dias": 2.27,
+        "porcentaje_en_anio": 1.18
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X64",
+        "egresos": 984,
+        "hombres": 230,
+        "mujeres": 754,
+        "edad_promedio": 23.55,
+        "estancia_promedio_dias": 2.89,
+        "porcentaje_en_anio": 25.79
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X65",
+        "egresos": 35,
+        "hombres": 21,
+        "mujeres": 14,
+        "edad_promedio": 33.4,
+        "estancia_promedio_dias": 3.06,
+        "porcentaje_en_anio": 0.92
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X66",
+        "egresos": 19,
+        "hombres": 13,
+        "mujeres": 6,
+        "edad_promedio": 34.53,
+        "estancia_promedio_dias": 2.58,
+        "porcentaje_en_anio": 0.5
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X67",
+        "egresos": 13,
+        "hombres": 8,
+        "mujeres": 5,
+        "edad_promedio": 26.92,
+        "estancia_promedio_dias": 2.15,
+        "porcentaje_en_anio": 0.34
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X68",
+        "egresos": 338,
+        "hombres": 177,
+        "mujeres": 161,
+        "edad_promedio": 31.83,
+        "estancia_promedio_dias": 2.85,
+        "porcentaje_en_anio": 8.86
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X69",
+        "egresos": 160,
+        "hombres": 66,
+        "mujeres": 94,
+        "edad_promedio": 28.06,
+        "estancia_promedio_dias": 3.24,
+        "porcentaje_en_anio": 4.19
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X70",
+        "egresos": 279,
+        "hombres": 183,
+        "mujeres": 96,
+        "edad_promedio": 28.31,
+        "estancia_promedio_dias": 4.97,
+        "porcentaje_en_anio": 7.31
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X71",
+        "egresos": 5,
+        "hombres": 4,
+        "mujeres": 1,
+        "edad_promedio": 27.2,
+        "estancia_promedio_dias": 17.6,
+        "porcentaje_en_anio": 0.13
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X72",
+        "egresos": 18,
+        "hombres": 13,
+        "mujeres": 5,
+        "edad_promedio": 30.28,
+        "estancia_promedio_dias": 7.06,
+        "porcentaje_en_anio": 0.47
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X73",
+        "egresos": 2,
+        "hombres": 2,
+        "mujeres": 0,
+        "edad_promedio": 38.0,
+        "estancia_promedio_dias": 2.0,
+        "porcentaje_en_anio": 0.05
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X74",
+        "egresos": 22,
+        "hombres": 19,
+        "mujeres": 3,
+        "edad_promedio": 33.27,
+        "estancia_promedio_dias": 4.73,
+        "porcentaje_en_anio": 0.58
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X75",
+        "egresos": 5,
+        "hombres": 4,
+        "mujeres": 1,
+        "edad_promedio": 24.2,
+        "estancia_promedio_dias": 3.8,
+        "porcentaje_en_anio": 0.13
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X76",
+        "egresos": 23,
+        "hombres": 14,
+        "mujeres": 9,
+        "edad_promedio": 28.48,
+        "estancia_promedio_dias": 9.22,
+        "porcentaje_en_anio": 0.6
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X77",
+        "egresos": 6,
+        "hombres": 2,
+        "mujeres": 4,
+        "edad_promedio": 48.0,
+        "estancia_promedio_dias": 9.33,
+        "porcentaje_en_anio": 0.16
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X78",
+        "egresos": 469,
+        "hombres": 276,
+        "mujeres": 193,
+        "edad_promedio": 30.03,
+        "estancia_promedio_dias": 5.59,
+        "porcentaje_en_anio": 12.29
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X79",
+        "egresos": 30,
+        "hombres": 24,
+        "mujeres": 6,
+        "edad_promedio": 35.03,
+        "estancia_promedio_dias": 7.3,
+        "porcentaje_en_anio": 0.79
+      },
+      {
+        "anio": 2024,
+        "causa_cie3": "X80",
+        "egresos": 61,
+        "hombres": 38,
+        "mujeres": 23,
+        "edad_promedio": 29.59,
+        "estancia_promedio_dias": 11.0,
+        "porcentaje_en_anio": 1.6
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X60",
+        "egresos": 492,
+        "hombres": 124,
+        "mujeres": 368,
+        "edad_promedio": 21.61,
+        "estancia_promedio_dias": 3.19,
+        "porcentaje_en_anio": 10.56
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X61",
+        "egresos": 917,
+        "hombres": 238,
+        "mujeres": 679,
+        "edad_promedio": 25.02,
+        "estancia_promedio_dias": 3.97,
+        "porcentaje_en_anio": 19.68
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X62",
+        "egresos": 100,
+        "hombres": 47,
+        "mujeres": 53,
+        "edad_promedio": 27.43,
+        "estancia_promedio_dias": 2.37,
+        "porcentaje_en_anio": 2.15
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X63",
+        "egresos": 118,
+        "hombres": 35,
+        "mujeres": 83,
+        "edad_promedio": 21.26,
+        "estancia_promedio_dias": 4.38,
+        "porcentaje_en_anio": 2.53
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X64",
+        "egresos": 1291,
+        "hombres": 352,
+        "mujeres": 938,
+        "edad_promedio": 24.03,
+        "estancia_promedio_dias": 2.93,
+        "porcentaje_en_anio": 27.71
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X65",
+        "egresos": 34,
+        "hombres": 29,
+        "mujeres": 5,
+        "edad_promedio": 35.44,
+        "estancia_promedio_dias": 13.29,
+        "porcentaje_en_anio": 0.73
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X66",
+        "egresos": 38,
+        "hombres": 22,
+        "mujeres": 16,
+        "edad_promedio": 28.95,
+        "estancia_promedio_dias": 3.32,
+        "porcentaje_en_anio": 0.82
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X67",
+        "egresos": 18,
+        "hombres": 7,
+        "mujeres": 11,
+        "edad_promedio": 35.17,
+        "estancia_promedio_dias": 3.17,
+        "porcentaje_en_anio": 0.39
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X68",
+        "egresos": 354,
+        "hombres": 199,
+        "mujeres": 155,
+        "edad_promedio": 32.06,
+        "estancia_promedio_dias": 3.25,
+        "porcentaje_en_anio": 7.6
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X69",
+        "egresos": 215,
+        "hombres": 100,
+        "mujeres": 115,
+        "edad_promedio": 26.77,
+        "estancia_promedio_dias": 3.32,
+        "porcentaje_en_anio": 4.61
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X70",
+        "egresos": 367,
+        "hombres": 229,
+        "mujeres": 138,
+        "edad_promedio": 26.35,
+        "estancia_promedio_dias": 4.98,
+        "porcentaje_en_anio": 7.88
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X71",
+        "egresos": 4,
+        "hombres": 2,
+        "mujeres": 2,
+        "edad_promedio": 21.5,
+        "estancia_promedio_dias": 1.0,
+        "porcentaje_en_anio": 0.09
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X72",
+        "egresos": 15,
+        "hombres": 12,
+        "mujeres": 3,
+        "edad_promedio": 29.33,
+        "estancia_promedio_dias": 3.6,
+        "porcentaje_en_anio": 0.32
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X73",
+        "egresos": 4,
+        "hombres": 4,
+        "mujeres": 0,
+        "edad_promedio": 39.0,
+        "estancia_promedio_dias": 2.5,
+        "porcentaje_en_anio": 0.09
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X74",
+        "egresos": 13,
+        "hombres": 11,
+        "mujeres": 2,
+        "edad_promedio": 36.23,
+        "estancia_promedio_dias": 9.08,
+        "porcentaje_en_anio": 0.28
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X75",
+        "egresos": 9,
+        "hombres": 9,
+        "mujeres": 0,
+        "edad_promedio": 32.56,
+        "estancia_promedio_dias": 8.78,
+        "porcentaje_en_anio": 0.19
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X76",
+        "egresos": 17,
+        "hombres": 13,
+        "mujeres": 4,
+        "edad_promedio": 35.12,
+        "estancia_promedio_dias": 12.53,
+        "porcentaje_en_anio": 0.36
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X78",
+        "egresos": 574,
+        "hombres": 317,
+        "mujeres": 257,
+        "edad_promedio": 28.65,
+        "estancia_promedio_dias": 6.47,
+        "porcentaje_en_anio": 12.32
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X79",
+        "egresos": 34,
+        "hombres": 25,
+        "mujeres": 9,
+        "edad_promedio": 41.15,
+        "estancia_promedio_dias": 6.53,
+        "porcentaje_en_anio": 0.73
+      },
+      {
+        "anio": 2025,
+        "causa_cie3": "X80",
+        "egresos": 45,
+        "hombres": 20,
+        "mujeres": 25,
+        "edad_promedio": 28.42,
+        "estancia_promedio_dias": 7.44,
+        "porcentaje_en_anio": 0.97
+      }
+    ]
+  },
+  "informe_mortalidad": {
+    "tiempo_consulta_mortalidad_ms": 2954.134,
+    "total_filas_agrupadas": 23,
+    "total_registros_mortalidad": 685465,
+    "detalle_mortalidad": [
+      {
+        "anio": 2000,
+        "causa_cie3": "X60-X84",
+        "registros": 21766,
+        "observaciones_validas": 21503,
+        "suma_observacion": 7382.5165,
+        "promedio_observacion": 0.3433
+      },
+      {
+        "anio": 2001,
+        "causa_cie3": "X60-X84",
+        "registros": 23333,
+        "observaciones_validas": 23060,
+        "suma_observacion": 8075.8918,
+        "promedio_observacion": 0.3502
+      },
+      {
+        "anio": 2002,
+        "causa_cie3": "X60-X84",
+        "registros": 23565,
+        "observaciones_validas": 23282,
+        "suma_observacion": 8158.2881,
+        "promedio_observacion": 0.3504
+      },
+      {
+        "anio": 2003,
+        "causa_cie3": "X60-X84",
+        "registros": 24148,
+        "observaciones_validas": 23862,
+        "suma_observacion": 8598.5406,
+        "promedio_observacion": 0.3603
+      },
+      {
+        "anio": 2004,
+        "causa_cie3": "X60-X84",
+        "registros": 25244,
+        "observaciones_validas": 24907,
+        "suma_observacion": 8577.6554,
+        "promedio_observacion": 0.3444
+      },
+      {
+        "anio": 2005,
+        "causa_cie3": "X60-X84",
+        "registros": 25353,
+        "observaciones_validas": 25022,
+        "suma_observacion": 9003.885,
+        "promedio_observacion": 0.3598
+      },
+      {
+        "anio": 2006,
+        "causa_cie3": "X60-X84",
+        "registros": 25117,
+        "observaciones_validas": 24811,
+        "suma_observacion": 8910.9762,
+        "promedio_observacion": 0.3592
+      },
+      {
+        "anio": 2007,
+        "causa_cie3": "X60-X84",
+        "registros": 23714,
+        "observaciones_validas": 23409,
+        "suma_observacion": 9037.5417,
+        "promedio_observacion": 0.3861
+      },
+      {
+        "anio": 2008,
+        "causa_cie3": "X60-X84",
+        "registros": 25837,
+        "observaciones_validas": 25532,
+        "suma_observacion": 9704.2684,
+        "promedio_observacion": 0.3801
+      },
+      {
+        "anio": 2009,
+        "causa_cie3": "X60-X84",
+        "registros": 28125,
+        "observaciones_validas": 27814,
+        "suma_observacion": 10681.4742,
+        "promedio_observacion": 0.384
+      },
+      {
+        "anio": 2010,
+        "causa_cie3": "X60-X84",
+        "registros": 26920,
+        "observaciones_validas": 26605,
+        "suma_observacion": 10032.8456,
+        "promedio_observacion": 0.3771
+      },
+      {
+        "anio": 2011,
+        "causa_cie3": "X60-X84",
+        "registros": 30503,
+        "observaciones_validas": 30165,
+        "suma_observacion": 11348.09,
+        "promedio_observacion": 0.3762
+      },
+      {
+        "anio": 2012,
+        "causa_cie3": "X60-X84",
+        "registros": 29718,
+        "observaciones_validas": 29373,
+        "suma_observacion": 10975.8153,
+        "promedio_observacion": 0.3737
+      },
+      {
+        "anio": 2013,
+        "causa_cie3": "X60-X84",
+        "registros": 31004,
+        "observaciones_validas": 30638,
+        "suma_observacion": 11740.7877,
+        "promedio_observacion": 0.3832
+      },
+      {
+        "anio": 2014,
+        "causa_cie3": "X60-X84",
+        "registros": 32139,
+        "observaciones_validas": 31768,
+        "suma_observacion": 12566.3999,
+        "promedio_observacion": 0.3956
+      },
+      {
+        "anio": 2015,
+        "causa_cie3": "X60-X84",
+        "registros": 55312,
+        "observaciones_validas": 54952,
+        "suma_observacion": 22812.3178,
+        "promedio_observacion": 0.4151
+      },
+      {
+        "anio": 2016,
+        "causa_cie3": "X60-X84",
+        "registros": 30992,
+        "observaciones_validas": 30638,
+        "suma_observacion": 12415.695,
+        "promedio_observacion": 0.4052
+      },
+      {
+        "anio": 2017,
+        "causa_cie3": "X60-X84",
+        "registros": 31499,
+        "observaciones_validas": 31135,
+        "suma_observacion": 12819.0997,
+        "promedio_observacion": 0.4117
+      },
+      {
+        "anio": 2018,
+        "causa_cie3": "X60-X84",
+        "registros": 31908,
+        "observaciones_validas": 31554,
+        "suma_observacion": 12776.581,
+        "promedio_observacion": 0.4049
+      },
+      {
+        "anio": 2019,
+        "causa_cie3": "X60-X84",
+        "registros": 33547,
+        "observaciones_validas": 33191,
+        "suma_observacion": 14068.1561,
+        "promedio_observacion": 0.4239
+      },
+      {
+        "anio": 2020,
+        "causa_cie3": "X60-X84",
+        "registros": 34421,
+        "observaciones_validas": 34061,
+        "suma_observacion": 15186.3071,
+        "promedio_observacion": 0.4459
+      },
+      {
+        "anio": 2021,
+        "causa_cie3": "X60-X84",
+        "registros": 35966,
+        "observaciones_validas": 35608,
+        "suma_observacion": 16653.5384,
+        "promedio_observacion": 0.4677
+      },
+      {
+        "anio": 2022,
+        "causa_cie3": "X60-X84",
+        "registros": 35334,
+        "observaciones_validas": 34967,
+        "suma_observacion": 16036.1476,
+        "promedio_observacion": 0.4586
+      }
+    ]
+  }
+}

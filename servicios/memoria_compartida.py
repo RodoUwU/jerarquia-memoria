@@ -16,15 +16,19 @@ Implementa dos contextos complementarios con procesos independientes (`multiproc
 """
 
 from __future__ import annotations
+
 import io
 import json
 import multiprocessing as mp
 import os
 from multiprocessing import shared_memory
 from typing import Any, Dict, List
+
 import pandas as pd
+
 from config import ARCHIVOS_EGRESOS, FILES_DIR, STORE_DIR
 from kax_adapter import KaxManager
+
 
 def _proceso_analizador_ipc(
     cola_metadatos: mp.Queue,
@@ -210,13 +214,13 @@ def ejecutar_servicio_memoria_compartida(kax_mgr: KaxManager) -> Dict[str, Any]:
     # 1) Segmento manual en memoria compartida LOCAL de Kax
     client.makeShm(seg_dinamico_local, len(payload_bytes) + 64)
     kax_mgr.registrar_hash_local(seg_dinamico_local)
-    client.putDataToShm(seg_dinamico_local, payload_bytes.decode("utf-8"))
+    client.putDataToShm(seg_dinamico_local, payload_bytes)
     leido_local = client.getDataFromShm(seg_dinamico_local)
 
     # 2) Segmento manual en memoria compartida en la NUBE de Kax
     res_reserva = client.makeShmInCloud(seg_dinamico_nube, len(payload_bytes) + 64)
     kax_mgr.registrar_hash_nube(seg_dinamico_nube)
-    res_llenado = client.putDataToShmInCloud(seg_dinamico_nube, payload_bytes.decode("utf-8"))
+    res_llenado = client.putDataToShmInCloud(seg_dinamico_nube, payload_bytes)
     leido_nube = client.getDataFromShmInCloud(seg_dinamico_nube)
 
     # 3) Guardamos el resultado recuperado en la carpeta `store/` usando `client.saveFile`

@@ -37,7 +37,7 @@ def _extraer_hash_de_metadata(metadata: Any) -> Optional[str]:
                 return str(metadata[clave])
         # Si viene anidado por nombre de archivo: {"archivo.csv": {"hash": "..."}}
         for valor in metadata.values():
-            if isinstance(valor, (dict, list)):
+            if isinstance(valor, dict):
                 sub = _extraer_hash_de_metadata(valor)
                 if sub:
                     return sub

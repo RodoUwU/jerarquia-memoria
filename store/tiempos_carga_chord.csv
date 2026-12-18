@@ -1,0 +1,5 @@
+orden,archivo,tamano_bytes,tamano_mb,tiempo_carga_ms,tiempo_carga_s,velocidad_mb_s,estado,status_code,owner,hops,metodo_upload,error,fecha_hora
+1,Egresos2023_X60_X84.csv,632675,0.6034,423.717,0.4237,1.424,OK,201,148.247.204.119:7000,1,multipart,,2026-12-16T10:13:16
+2,Egresos2024_X60_X84.csv,736496,0.7024,193.975,0.194,3.621,OK,201,148.247.204.212:7000,0,multipart,,2026-12-16T10:13:17
+3,Egresos2025_X60_X84.csv,908382,0.8663,415.997,0.416,2.082,OK,201,148.247.204.212:7000,0,multipart,,2026-12-16T10:13:17
+4,mortality_suicidios_X60_X84.csv,59897645,57.1228,13159.574,13.1596,4.341,OK,201,148.247.204.174:7000,1,multipart,,2026-12-16T10:13:30

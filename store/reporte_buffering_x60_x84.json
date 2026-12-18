@@ -14,7 +14,7 @@
         "eventos_overflow": 0,
         "registros_producidos": 40000,
         "ocupacion_maxima_buffer": 1,
-        "duracion_productor_seg": 0.35
+        "duracion_productor_seg": 0.351
       },
       "consumidor": {
         "lotes_consumidos": 16,
@@ -25,8 +25,8 @@
           2000,
           2022
         ],
-        "duracion_consumidor_seg": 0.348,
-        "throughput_reg_por_seg": 114942.5
+        "duracion_consumidor_seg": 0.344,
+        "throughput_reg_por_seg": 116279.1
       }
     },
     {
@@ -41,7 +41,7 @@
         "eventos_overflow": 7,
         "registros_producidos": 40000,
         "ocupacion_maxima_buffer": 5,
-        "duracion_productor_seg": 0.353
+        "duracion_productor_seg": 0.36
       },
       "consumidor": {
         "lotes_consumidos": 9,
@@ -52,8 +52,8 @@
           2000,
           2022
         ],
-        "duracion_consumidor_seg": 0.732,
-        "throughput_reg_por_seg": 30737.7
+        "duracion_consumidor_seg": 0.746,
+        "throughput_reg_por_seg": 30160.9
       }
     }
   ]

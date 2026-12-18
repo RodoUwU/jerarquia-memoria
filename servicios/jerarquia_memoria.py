@@ -120,12 +120,13 @@ def ejecutar_servicio_jerarquia(kax_mgr: KaxManager) -> Dict[str, Any]:
         tiempos_niveles["L4_cloud_subida"].append(lat_cloud_up)
 
         hash_id = kax_mgr.extraer_hash(meta_cloud)
-        kax_mgr.registrar_hash_local(hash_id)
-        kax_mgr.registrar_hash_nube(hash_id)
+        if not hash_id and isinstance(meta_cloud, dict) and meta_cloud.get("resources"):
+            hash_id = meta_cloud["resources"][0].get("hash")
         if not hash_id:
             raise RuntimeError(f"No se pudo obtener el hash de metadata para {ruta.name}: {meta_cloud}")
+        kax_mgr.registrar_hash_local(hash_id)
+        kax_mgr.registrar_hash_nube(hash_id)
         hashes_por_anio[anio] = hash_id
-
         # 3) Lectura desde Nivel 2: Memoria Compartida Local (`getRes`)
         t0 = time.perf_counter()
         raw_shm = client.getRes(hash_id)
